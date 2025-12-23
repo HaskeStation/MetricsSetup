@@ -52,7 +52,7 @@ services:
       # - GF_AUTH_GITHUB_CLIENT_ID=
       # - GF_AUTH_GITHUB_CLIENT_SECRET=
       # - GF_AUTH_GITHUB_SCOPES=user:email,read:org
-      # - GF_AUTH_GITHUB_ALLOWED_ORGANIZATIONS=SpaceStation220
+      # - GF_AUTH_GITHUB_ALLOWED_ORGANIZATIONS=Org1
     depends_on:
       - prometheus
     networks:
